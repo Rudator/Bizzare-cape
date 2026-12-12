@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.bizarre.cape.mixin",
+  "plugin": "dev.bizarre.cape.mixin.BizarreCapeMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["CapePredicateMixin", "CapeAttributesMixin", "LivingFlightMixin", "PlayerFlightMixin", "SoulPacketMixin", "CooldownMixin", "octo.OctoBackSlotMixin"],
+  "client": ["LocalFlightMixin", "ElytraRenderMixin", "SoulRenderMixin", "SoulHudMixin", "BetterEndRenderMixin", "CapeRenderMixin", "octo.OctoBeltRenderMixin", "octo.OctoArmsRootMixin", "octo.OctoFirstPersonMixin"],
+  "injectors": {"defaultRequire": 1}
+}

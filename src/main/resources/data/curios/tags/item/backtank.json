@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "create:copper_backtank", "required": false},
+    {"id": "create:netherite_backtank", "required": false},
+    {"id": "tentaworks:copper_tentacle_rig", "required": false},
+    {"id": "tentaworks:netherite_tentacle_rig", "required": false}
+  ]
+}

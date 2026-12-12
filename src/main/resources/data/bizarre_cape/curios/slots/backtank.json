@@ -1,0 +1,7 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "create"}],
+  "size": 1,
+  "order": 25,
+  "icon": "bizarre_cape:slot/backtank",
+  "add_cosmetic": false
+}

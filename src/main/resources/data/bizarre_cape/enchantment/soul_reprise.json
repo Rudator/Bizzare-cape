@@ -1,0 +1,12 @@
+{
+  "description": {"translate": "enchantment.bizarre_cape.soul_reprise"},
+  "supported_items": "#bizarre_cape:enchantable/soul_elytra",
+  "primary_items": "#bizarre_cape:enchantable/soul_elytra",
+  "weight": 5,
+  "max_level": 2,
+  "min_cost": {"base": 15, "per_level_above_first": 10},
+  "max_cost": {"base": 45, "per_level_above_first": 10},
+  "anvil_cost": 4,
+  "slots": ["chest"],
+  "effects": {}
+}

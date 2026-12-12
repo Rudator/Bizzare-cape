@@ -1,0 +1,9 @@
+{
+  "enchantment.bizarre_cape.soul_reprise": "Возвращение души",
+  "enchantment.bizarre_cape.soul_reprise.desc": "Уменьшает время кулдауна буста.",
+  "tooltip.bizarre_cape.boost_cooldown": "Кулдаун буста: %s с",
+  "message.bizarre_cape.boost_cooldown": "Буст души: осталось %s с",
+  "curios.identifier.backtank": "Баллон",
+  "curios.modifiers.backtank": "В слоте баллона:",
+  "accessories.slot.backtank": "Баллон"
+}

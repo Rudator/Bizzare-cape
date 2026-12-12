@@ -1,0 +1,9 @@
+{
+  "enchantment.bizarre_cape.soul_reprise": "Повернення душі",
+  "enchantment.bizarre_cape.soul_reprise.desc": "Зменшує час відновлення прискорення.",
+  "tooltip.bizarre_cape.boost_cooldown": "Відновлення прискорення: %s с",
+  "message.bizarre_cape.boost_cooldown": "Прискорення душі: залишилося %s с",
+  "curios.identifier.backtank": "Балон",
+  "curios.modifiers.backtank": "У слоті балона:",
+  "accessories.slot.backtank": "Балон"
+}

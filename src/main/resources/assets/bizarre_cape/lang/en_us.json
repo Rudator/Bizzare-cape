@@ -1,0 +1,9 @@
+{
+  "enchantment.bizarre_cape.soul_reprise": "Soul Reprise",
+  "enchantment.bizarre_cape.soul_reprise.desc": "Reduces boost cooldown.",
+  "tooltip.bizarre_cape.boost_cooldown": "Boost cooldown: %s s",
+  "message.bizarre_cape.boost_cooldown": "Soul boost: %s s remaining",
+  "curios.identifier.backtank": "Backtank",
+  "curios.modifiers.backtank": "When worn as Backtank:",
+  "accessories.slot.backtank": "Backtank"
+}
